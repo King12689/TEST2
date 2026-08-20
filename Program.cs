@@ -11,6 +11,8 @@ namespace Githuib
         static void Main(string[] args)
         {
             Console.WriteLine("Hello");
+
+            Console.WriteLine("fuck u");
         }
     }
 }
